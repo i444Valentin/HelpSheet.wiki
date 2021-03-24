@@ -1,0 +1,1 @@
+![](file:///C:/Users/Walentin/Downloads/helpsheet_icon_splash_screen.png)
